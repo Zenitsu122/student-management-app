@@ -1,0 +1,35 @@
+name: first_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  # Dart SDK version used for development
+  sdk: '>=3.3.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # UI/Charts packages
+  fl_chart: ^0.68.0         # Your chosen version
+  google_fonts: ^6.2.1
+
+  # 🌟 Updated Firebase packages (Crucial for fixing dependency conflicts) 🌟
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.2
+  cloud_firestore: ^4.14.2
+  firebase_storage: ^11.5.7
+  firebase_messaging: ^14.7.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
